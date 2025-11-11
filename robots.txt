@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smp.hsiachen.com/sitemap.xml
